@@ -3,12 +3,13 @@ const fs = require('fs');
 const path = require('path');
 
 const PORT = process.env.PORT || 8000;
+const ROOT_DIR = path.resolve(__dirname, '..');
 
 const MIME_TYPES = {
-  '.html': 'text/html',
-  '.css': 'text/css',
-  '.js': 'text/javascript',
-  '.json': 'application/json',
+  '.html': 'text/html; charset=UTF-8',
+  '.css': 'text/css; charset=UTF-8',
+  '.js': 'text/javascript; charset=UTF-8',
+  '.json': 'application/json; charset=UTF-8',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
@@ -21,16 +22,27 @@ const MIME_TYPES = {
 
 const server = http.createServer((req, res) => {
   let reqPath = decodeURI(req.url.split('?')[0]);
+
   if (reqPath === '/' || reqPath === '') {
     reqPath = '/index.html';
+  } else if (!path.extname(reqPath)) {
+    const candidatePath = path.join(ROOT_DIR, reqPath + '.html');
+    if (fs.existsSync(candidatePath)) {
+      reqPath = reqPath + '.html';
+    }
   }
 
-  const filePath = path.join(__dirname, reqPath);
+  const filePath = path.resolve(ROOT_DIR, '.' + reqPath);
+  if (!filePath.startsWith(ROOT_DIR)) {
+    res.writeHead(403, { 'Content-Type': 'text/plain' });
+    res.end('403 Forbidden');
+    return;
+  }
 
   fs.stat(filePath, (err, stats) => {
     if (err || !stats.isFile()) {
-      res.writeHead(404, { 'Content-Type': 'text/plain' });
-      res.end(`404 Not Found: ${reqPath}`);
+      res.writeHead(404, { 'Content-Type': 'text/html; charset=UTF-8' });
+      res.end(`<!DOCTYPE html><html><head><title>404 Not Found</title></head><body style="font-family:sans-serif;padding:40px;background:#F6F6F2;"><h2>404 Not Found</h2><p>The requested path <code>${reqPath}</code> does not exist.</p><p><a href="/">Return to Pharmacy Operations Hub</a></p></body></html>`);
       return;
     }
 
@@ -42,8 +54,7 @@ const server = http.createServer((req, res) => {
       'Access-Control-Allow-Origin': '*'
     });
 
-    const stream = fs.createReadStream(filePath);
-    stream.pipe(res);
+    fs.createReadStream(filePath).pipe(res);
   });
 });
 

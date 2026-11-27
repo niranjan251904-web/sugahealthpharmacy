@@ -421,7 +421,7 @@ const SAMPLE_ORDERS = [
     deliveryNotes: "Direct delivery to recipient only. Discreet dispatch.",
     totalAmount: 2400,
     pharmacistReview: {
-      pharmacistName: "Rahul Patel, R.Ph",
+      pharmacistName: "Licensed Pharmacist on Duty",
       reviewTimestamp: "14 Nov 2026, 10:30 AM",
       stockVerified: false,
       batchVerified: true,
@@ -488,7 +488,7 @@ const SAMPLE_ORDERS = [
     deliveryNotes: "Security desk at main gate authorized.",
     totalAmount: 2150,
     pharmacistReview: {
-      pharmacistName: "Rahul Patel, R.Ph (TN-PH-82914)",
+      pharmacistName: "Licensed Pharmacist (Lic. TN-PH-82914)",
       reviewTimestamp: "14 Nov 2026, 09:50 AM",
       stockVerified: true,
       batchVerified: true,
@@ -507,7 +507,7 @@ const SAMPLE_ORDERS = [
         {
           time: "14 Nov 2026, 09:50 AM",
           status: "Stock Verified & Ready",
-          note: "Approved by Chief Pharmacist Rahul Patel. Transferred to Delivery Hub. Tracking #BD-849201948"
+          note: "Approved by Licensed Pharmacist on Duty. Transferred to Delivery Hub. Tracking #BD-849201948"
         }
       ]
     }
@@ -561,7 +561,7 @@ const SAMPLE_ORDERS = [
     deliveryNotes: "Deliver during office hours (10 AM - 6 PM).",
     totalAmount: 1300,
     pharmacistReview: {
-      pharmacistName: "Rahul Patel, R.Ph (TN-PH-82914)",
+      pharmacistName: "Licensed Pharmacist (Lic. TN-PH-82914)",
       reviewTimestamp: "13 Nov 2026, 05:00 PM",
       stockVerified: true,
       batchVerified: true,
@@ -644,7 +644,7 @@ const SAMPLE_ORDERS = [
     deliveryNotes: "Call 15 minutes before arrival. Hand over in person.",
     totalAmount: 1650,
     pharmacistReview: {
-      pharmacistName: "Rahul Patel, R.Ph (TN-PH-82914)",
+      pharmacistName: "Licensed Pharmacist (Lic. TN-PH-82914)",
       reviewTimestamp: "13 Nov 2026, 02:40 PM",
       stockVerified: true,
       batchVerified: true,
@@ -917,7 +917,7 @@ class PharmacyDB {
 
     order.status = "ready_for_shipping";
     order.pharmacistReview = {
-      pharmacistName: "Rahul Patel, R.Ph (Reg. #TN-PH-82914)",
+      pharmacistName: "Licensed Pharmacist on Duty (Lic. TN-PH-82914)",
       reviewTimestamp: nowStr,
       stockVerified: true,
       batchVerified: true,
@@ -931,7 +931,7 @@ class PharmacyDB {
       {
         time: nowStr,
         status: "Stock Verified & Ready",
-        note: `Approved by Chief Pharmacist Rahul Patel. Transferred to Delivery Hub. Tracking #${generatedTracking}`
+        note: `Approved by Licensed Pharmacist (Lic. TN-PH-82914). Transferred to Delivery Hub. Tracking #${generatedTracking}`
       }
     ];
 

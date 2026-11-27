@@ -259,34 +259,34 @@ function renderShipmentsList() {
 
             <!-- Step 1: Stock Verified -->
             <div class="relative z-10 flex flex-col items-center">
-              <div class="w-6 h-6 rounded-full ${step >= 1 ? 'bg-[#16171A] text-white' : 'bg-[#E3E3DC] text-[#747680]'} flex items-center justify-center text-[10px] font-bold">
+              <div class="w-5 h-5 sm:w-6 sm:h-6 rounded-full ${step >= 1 ? 'bg-[#16171A] text-white' : 'bg-[#E3E3DC] text-[#747680]'} flex items-center justify-center text-[10px] font-bold">
                 <svg class="w-3 h-3 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
               </div>
-              <span class="text-[11px] font-semibold text-[#16171A] mt-1">Stock Verified</span>
+              <span class="text-[10px] sm:text-[11px] font-semibold text-[#16171A] mt-1 text-center leading-tight">Stock Verified</span>
             </div>
 
             <!-- Step 2: Picked Up -->
             <div class="relative z-10 flex flex-col items-center">
-              <div class="w-6 h-6 rounded-full ${step >= 2 ? 'bg-[#16171A] text-white' : 'bg-[#F0F0EA] border border-[#E3E3DC] text-[#747680]'} flex items-center justify-center text-[10px] font-bold">
+              <div class="w-5 h-5 sm:w-6 sm:h-6 rounded-full ${step >= 2 ? 'bg-[#16171A] text-white' : 'bg-[#F0F0EA] border border-[#E3E3DC] text-[#747680]'} flex items-center justify-center text-[10px] font-bold">
                 ${step >= 2 ? '<svg class="w-3 h-3 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>' : '2'}
               </div>
-              <span class="text-[11px] font-semibold ${step >= 2 ? 'text-[#16171A]' : 'text-[#9DA0AA]'} mt-1">Picked Up</span>
+              <span class="text-[10px] sm:text-[11px] font-semibold ${step >= 2 ? 'text-[#16171A]' : 'text-[#9DA0AA]'} mt-1 text-center leading-tight">Picked Up</span>
             </div>
 
             <!-- Step 3: In Transit -->
             <div class="relative z-10 flex flex-col items-center">
-              <div class="w-6 h-6 rounded-full ${step >= 3 ? 'bg-[#16171A] text-white' : 'bg-[#F0F0EA] border border-[#E3E3DC] text-[#747680]'} flex items-center justify-center text-[10px] font-bold">
+              <div class="w-5 h-5 sm:w-6 sm:h-6 rounded-full ${step >= 3 ? 'bg-[#16171A] text-white' : 'bg-[#F0F0EA] border border-[#E3E3DC] text-[#747680]'} flex items-center justify-center text-[10px] font-bold">
                 ${step >= 3 ? '<svg class="w-3 h-3 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>' : '3'}
               </div>
-              <span class="text-[11px] font-semibold ${step >= 3 ? 'text-[#16171A]' : 'text-[#9DA0AA]'} mt-1">Out for Delivery</span>
+              <span class="text-[10px] sm:text-[11px] font-semibold ${step >= 3 ? 'text-[#16171A]' : 'text-[#9DA0AA]'} mt-1 text-center leading-tight">Out for Delivery</span>
             </div>
 
             <!-- Step 4: Delivered -->
             <div class="relative z-10 flex flex-col items-center">
-              <div class="w-6 h-6 rounded-full ${step >= 4 ? 'bg-emerald-700 text-white' : 'bg-[#F0F0EA] border border-[#E3E3DC] text-[#747680]'} flex items-center justify-center text-[10px] font-bold">
+              <div class="w-5 h-5 sm:w-6 sm:h-6 rounded-full ${step >= 4 ? 'bg-emerald-700 text-white' : 'bg-[#F0F0EA] border border-[#E3E3DC] text-[#747680]'} flex items-center justify-center text-[10px] font-bold">
                 ${step >= 4 ? '<svg class="w-3 h-3 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>' : '4'}
               </div>
-              <span class="text-[11px] font-semibold ${step >= 4 ? 'text-emerald-800' : 'text-[#9DA0AA]'} mt-1">Delivered</span>
+              <span class="text-[10px] sm:text-[11px] font-semibold ${step >= 4 ? 'text-emerald-800' : 'text-[#9DA0AA]'} mt-1 text-center leading-tight">Delivered</span>
             </div>
           </div>
         </div>

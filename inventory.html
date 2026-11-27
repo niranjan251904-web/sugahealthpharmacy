@@ -96,7 +96,6 @@
       </div>
     </div>
   </aside>
-  </aside>
 
   <!-- MAIN VIEWPORT -->
   <main class="flex-1 p-4 md:p-8 overflow-y-auto max-w-[1600px] mx-auto w-full flex flex-col justify-between">
@@ -109,15 +108,15 @@
           <p class="text-xs text-[#747680] mt-1">Live vault quantities, batch lot numbers, storage compliance, and active dispensing demand across all 8 prescribed formulations.</p>
         </div>
 
-        <div class="flex items-center gap-2">
-          <button onclick="openRestockModal()" class="px-3.5 py-2 rounded-full bg-[#16171A] text-white text-xs font-semibold hover:bg-black transition-colors flex items-center gap-1.5">
+        <div class="flex flex-wrap sm:flex-nowrap items-center gap-2">
+          <button onclick="openRestockModal()" class="px-3.5 py-2 rounded-full bg-[#16171A] text-white text-xs font-semibold hover:bg-black transition-colors flex items-center gap-1.5 min-h-[38px]">
             <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
             <span>Restock Inventory</span>
           </button>
-          <button onclick="PharmacyDB.clearInventory(); renderInventoryDeck(); showToastNotification('Central vault cleared to 0 items.');" class="px-3 py-2 rounded-full bg-[#FCFCF9] border border-[#E3E3DC] text-xs font-semibold text-[#747680] hover:text-[#A81B1B] hover:border-[#F8B4B4] transition-colors" title="Wipe all inventory records">
+          <button onclick="PharmacyDB.clearInventory(); renderInventoryDeck(); showToastNotification('Central vault cleared to 0 items.');" class="px-3 py-2 rounded-full bg-[#FCFCF9] border border-[#E3E3DC] text-xs font-semibold text-[#747680] hover:text-[#A81B1B] hover:border-[#F8B4B4] transition-colors min-h-[38px]" title="Wipe all inventory records">
             Clear Vault (0 SKUs)
           </button>
-          <a href="index.html" class="px-3.5 py-2 rounded-full bg-[#FCFCF9] border border-[#E3E3DC] text-xs font-semibold text-[#16171A] hover:bg-[#F0F0EA] transition-colors flex items-center gap-1.5">
+          <a href="index.html" class="px-3.5 py-2 rounded-full bg-[#FCFCF9] border border-[#E3E3DC] text-xs font-semibold text-[#16171A] hover:bg-[#F0F0EA] transition-colors flex items-center gap-1.5 min-h-[38px]">
             <span>Pharmacy Queue &rarr;</span>
           </a>
         </div>
@@ -160,11 +159,11 @@
 
       <!-- CATEGORY FILTER TABS & SEARCH -->
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
-        <div class="flex items-center gap-1.5 overflow-x-auto pb-1 text-xs">
-          <button onclick="setInventoryCategory('all')" id="inv-cat-all" class="px-3.5 py-1.5 rounded-full font-semibold bg-[#16171A] text-white transition-colors">All Medicines</button>
-          <button onclick="setInventoryCategory('Weight loss')" id="inv-cat-Weight loss" class="px-3.5 py-1.5 rounded-full font-medium bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors">Weight Loss</button>
-          <button onclick="setInventoryCategory('Hair growth')" id="inv-cat-Hair growth" class="px-3.5 py-1.5 rounded-full font-medium bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors">Hair Growth</button>
-          <button onclick="setInventoryCategory('Sexual health')" id="inv-cat-Sexual health" class="px-3.5 py-1.5 rounded-full font-medium bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors">Sexual Health</button>
+        <div class="flex items-center gap-1.5 overflow-x-auto pb-1 text-xs scrollbar-none">
+          <button onclick="setInventoryCategory('all')" id="inv-cat-all" class="px-3.5 py-1.5 rounded-full font-semibold bg-[#16171A] text-white transition-colors whitespace-nowrap shrink-0">All Medicines</button>
+          <button onclick="setInventoryCategory('Weight loss')" id="inv-cat-Weight loss" class="px-3.5 py-1.5 rounded-full font-medium bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors whitespace-nowrap shrink-0">Weight Loss</button>
+          <button onclick="setInventoryCategory('Hair growth')" id="inv-cat-Hair growth" class="px-3.5 py-1.5 rounded-full font-medium bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors whitespace-nowrap shrink-0">Hair Growth</button>
+          <button onclick="setInventoryCategory('Sexual health')" id="inv-cat-Sexual health" class="px-3.5 py-1.5 rounded-full font-medium bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors whitespace-nowrap shrink-0">Sexual Health</button>
         </div>
 
         <div class="relative w-full sm:w-72">
@@ -191,7 +190,7 @@
     <footer class="mt-8 pt-6 border-t border-[#E3E3DC] text-xs text-[#747680] pb-8">
       <div class="flex flex-col md:flex-row items-center justify-between gap-3">
         <div class="flex items-center gap-2.5">
-          <img src="assets/images/suga-logo.png" alt="suga.health" class="h-6 w-auto object-contain inline-block" />
+          <img src="assets/images/suga-logo.png" alt="suga.health" class="h-7 w-auto object-contain inline-block" />
           <span>· Central Dispensing Vault (Lic. TN-PH-82914) · All rights reserved.</span>
         </div>
         <div class="flex items-center gap-4">
@@ -482,16 +481,16 @@
 
             <!-- Interactive Quick Controls -->
             <div class="mt-4 pt-3 border-t border-[#E3E3DC] flex items-center justify-between gap-2">
-              <div class="flex items-center gap-1">
-                <button onclick="adjustStock('${item.id}', -1)" title="Decrease by 1" class="w-7 h-7 rounded-lg bg-[#F0F0EA] border border-[#E3E3DC] flex items-center justify-center font-bold text-[#16171A] hover:bg-[#E8E8E1] transition-colors">
+              <div class="flex items-center gap-1.5">
+                <button onclick="adjustStock('${item.id}', -1)" title="Decrease by 1" class="w-10 h-10 sm:w-8 sm:h-8 rounded-lg bg-[#F0F0EA] border border-[#E3E3DC] flex items-center justify-center font-bold text-base text-[#16171A] hover:bg-[#E8E8E1] transition-colors">
                   -
                 </button>
-                <button onclick="adjustStock('${item.id}', 1)" title="Increase by 1" class="w-7 h-7 rounded-lg bg-[#F0F0EA] border border-[#E3E3DC] flex items-center justify-center font-bold text-[#16171A] hover:bg-[#E8E8E1] transition-colors">
+                <button onclick="adjustStock('${item.id}', 1)" title="Increase by 1" class="w-10 h-10 sm:w-8 sm:h-8 rounded-lg bg-[#F0F0EA] border border-[#E3E3DC] flex items-center justify-center font-bold text-base text-[#16171A] hover:bg-[#E8E8E1] transition-colors">
                   +
                 </button>
               </div>
 
-              <button onclick="openRestockModal('${item.id}')" class="px-3 py-1 rounded-full bg-[#FCFCF9] border border-[#E3E3DC] text-[11px] font-semibold text-[#16171A] hover:bg-[#F0F0EA] transition-colors">
+              <button onclick="openRestockModal('${item.id}')" class="px-3.5 py-2 sm:py-1.5 rounded-full bg-[#FCFCF9] border border-[#E3E3DC] text-xs sm:text-[11px] font-semibold text-[#16171A] hover:bg-[#F0F0EA] transition-colors min-h-[40px] sm:min-h-0">
                 Restock Lot
               </button>
             </div>

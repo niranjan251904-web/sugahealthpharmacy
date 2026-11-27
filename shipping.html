@@ -42,7 +42,7 @@
           <img 
             src="assets/images/suga-logo.png" 
             alt="suga.health - Live Naturally" 
-            class="h-8 sm:h-9 md:h-11 w-auto max-w-[150px] sm:max-w-[180px] md:max-w-[190px] object-contain transition-transform group-hover:scale-[1.02]"
+            class="h-10 sm:h-12 md:h-14 w-auto max-w-[160px] sm:max-w-[190px] md:max-w-[210px] object-contain transition-transform group-hover:scale-[1.02]"
           />
         </a>
         <div class="flex items-center gap-2 md:hidden">
@@ -116,8 +116,8 @@
       </div>
 
       <!-- Search and Add Order -->
-      <div class="flex items-center gap-2.5">
-        <div class="relative w-full md:w-80">
+      <div class="flex flex-wrap sm:flex-nowrap items-center gap-2.5">
+        <div class="relative w-full sm:w-64 md:w-80">
           <svg class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-[#747680]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
           </svg>
@@ -129,7 +129,7 @@
             class="w-full pl-9 pr-3.5 py-2 bg-[#FCFCF9] border border-[#E3E3DC] rounded-lg text-xs text-[#16171A] placeholder-[#747680] focus:outline-none focus:border-[#16171A] transition-colors"
           >
         </div>
-        <a href="index.html" class="px-3.5 py-2 rounded-full bg-[#FCFCF9] border border-[#E3E3DC] text-xs font-semibold text-[#16171A] hover:bg-[#F0F0EA] transition-colors flex items-center gap-1.5 shrink-0">
+        <a href="index.html" class="px-3.5 py-2 rounded-full bg-[#FCFCF9] border border-[#E3E3DC] text-xs font-semibold text-[#16171A] hover:bg-[#F0F0EA] transition-colors flex items-center gap-1.5 shrink-0 min-h-[38px]">
           <span>+ Pharmacy Queue</span>
         </a>
       </div>
@@ -188,17 +188,17 @@
 
     <!-- FILTER TABS & CARRIER FILTER -->
     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
-      <div class="flex items-center gap-1.5 overflow-x-auto pb-1 text-xs">
-        <button onclick="setShippingStatusFilter('all')" id="ship-tab-all" class="px-3.5 py-1.5 rounded-full font-semibold bg-[#16171A] text-white transition-colors">
+      <div class="flex items-center gap-1.5 overflow-x-auto pb-1 text-xs scrollbar-none">
+        <button onclick="setShippingStatusFilter('all')" id="ship-tab-all" class="px-3.5 py-1.5 rounded-full font-semibold bg-[#16171A] text-white transition-colors whitespace-nowrap shrink-0">
           All Shipments <span id="ship-count-all" class="ml-1 opacity-80">(0)</span>
         </button>
-        <button onclick="setShippingStatusFilter('ready_for_shipping')" id="ship-tab-ready_for_shipping" class="px-3.5 py-1.5 rounded-full font-semibold bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors">
+        <button onclick="setShippingStatusFilter('ready_for_shipping')" id="ship-tab-ready_for_shipping" class="px-3.5 py-1.5 rounded-full font-semibold bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors whitespace-nowrap shrink-0">
           Awaiting Pickup <span id="ship-count-ready" class="ml-1 opacity-80">(0)</span>
         </button>
-        <button onclick="setShippingStatusFilter('in_transit')" id="ship-tab-in_transit" class="px-3.5 py-1.5 rounded-full font-semibold bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors">
+        <button onclick="setShippingStatusFilter('in_transit')" id="ship-tab-in_transit" class="px-3.5 py-1.5 rounded-full font-semibold bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors whitespace-nowrap shrink-0">
           In Transit <span id="ship-count-transit" class="ml-1 opacity-80">(0)</span>
         </button>
-        <button onclick="setShippingStatusFilter('delivered')" id="ship-tab-delivered" class="px-3.5 py-1.5 rounded-full font-semibold bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors">
+        <button onclick="setShippingStatusFilter('delivered')" id="ship-tab-delivered" class="px-3.5 py-1.5 rounded-full font-semibold bg-[#FCFCF9] border border-[#E3E3DC] text-[#4E5057] hover:bg-[#F0F0EA] transition-colors whitespace-nowrap shrink-0">
           Delivered <span id="ship-count-delivered" class="ml-1 opacity-80">(0)</span>
         </button>
       </div>
@@ -224,7 +224,7 @@
     <footer class="mt-12 pt-6 border-t border-[#E3E3DC] text-xs text-[#747680] pb-8">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div class="flex items-center gap-2.5">
-          <img src="assets/images/suga-logo.png" alt="suga.health" class="h-6 w-auto object-contain inline-block" />
+          <img src="assets/images/suga-logo.png" alt="suga.health" class="h-7 w-auto object-contain inline-block" />
           <span>· Central Dispensing & Cold-Chain Shipping Logistics Hub · Licensed Pharmacy Facility TN-PH-82914.</span>
         </div>
         <div class="flex items-center gap-4">
